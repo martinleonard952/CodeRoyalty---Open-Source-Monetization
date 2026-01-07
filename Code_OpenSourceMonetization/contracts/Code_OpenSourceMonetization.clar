@@ -168,7 +168,6 @@
     (ok project-id)
   )
 )
-
 ;; Add or update contributor to a project
 (define-public (add-contributor (project-id uint) (contributor principal) (percentage uint))
   (let
