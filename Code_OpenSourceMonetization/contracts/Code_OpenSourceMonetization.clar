@@ -141,7 +141,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new project
 (define-public (create-project (name (string-ascii 50)))
   (let
