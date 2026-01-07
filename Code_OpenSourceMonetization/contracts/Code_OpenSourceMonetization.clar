@@ -326,7 +326,6 @@
     (ok (not (get is-active project)))
   )
 )
-
 ;; Update platform fee (owner only)
 (define-public (set-platform-fee (new-fee uint))
   (begin
