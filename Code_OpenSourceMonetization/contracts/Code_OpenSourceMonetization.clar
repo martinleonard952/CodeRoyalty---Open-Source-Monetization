@@ -255,7 +255,6 @@
     (ok net-amount)
   )
 )
-
 ;; Distribute earnings to contributors based on their percentages
 (define-public (distribute-to-contributor (project-id uint) (contributor principal))
   (let
