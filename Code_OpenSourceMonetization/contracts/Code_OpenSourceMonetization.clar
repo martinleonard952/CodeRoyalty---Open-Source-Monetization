@@ -309,7 +309,6 @@
     (ok claimable)
   )
 )
-
 ;; Toggle project active status
 (define-public (toggle-project-status (project-id uint))
   (let
