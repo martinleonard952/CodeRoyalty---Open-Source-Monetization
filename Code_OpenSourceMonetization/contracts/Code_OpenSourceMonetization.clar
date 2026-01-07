@@ -208,7 +208,6 @@
     (ok true)
   )
 )
-
 ;; Receive payment for a project
 (define-public (pay-project (project-id uint) (amount uint))
   (let
