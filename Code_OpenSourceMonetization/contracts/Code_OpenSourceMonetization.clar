@@ -286,7 +286,6 @@
     (ok distribution-amount)
   )
 )
-
 ;; Contributor claims their earned royalties
 (define-public (claim-royalties (project-id uint))
   (let
