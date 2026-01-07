@@ -191,7 +191,6 @@
     (ok true)
   )
 )
-
 ;; Update contributor percentage
 (define-public (update-contributor-percentage (project-id uint) (contributor principal) (new-percentage uint))
   (let
